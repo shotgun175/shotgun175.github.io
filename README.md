@@ -36,6 +36,7 @@ This repository is the GitHub Pages root for the `shotgun175` account
 | Bible Roster Updater | Command-line automation | GitHub repository |
 | Cash Shop Value | In-browser web app | https://shotgun175.github.io/LostArk-Cash-Shop-Value/ |
 | Lost Ark Checklist | In-browser web app | https://loa-checklist.web.app/ |
+| Lost Ark Recaps | In-browser guides | https://shotgun175.github.io/LostArk-Recaps/ |
 
 ## How to add a tool
 
@@ -164,8 +165,9 @@ press **Enable workflow** if the inactivity banner shows, then **Run workflow**
 
 ## Hub badge embeds (status / sync reference)
 
-`snippets/hub-badge.html` is the canonical badge source. All six tools
-embed it; when the badge changes, refresh these copies:
+`snippets/hub-badge.html` is the canonical badge source. Six of the
+seven entries embed it (Lost Ark Recaps links back from its own footer instead);
+when the badge changes, refresh these copies:
 
 | Tool | Where the badge lives |
 | --- | --- |
